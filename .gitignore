@@ -1,0 +1,47 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build folders
+bin/
+obj/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+
+# Test results
+TestResults/
+
+# Logs
+*.log
+
+# Publish
+publish/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local settings
+appsettings.Development.json
+local.settings.json
+
+# Database files
+*.db
+*.sqlite
+
+# Others
+*.vsix
+
+# Ignore node modules if any
+node_modules/
